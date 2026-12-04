@@ -35,3 +35,8 @@ logs/
 .DS_Store
 Thumbs.db
 desktop.ini
+# Spring Boot local configuration
+application.properties
+application-*.properties
+application.yml
+application-*.yml
